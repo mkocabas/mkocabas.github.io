@@ -24,5 +24,6 @@
 - [PromptHMR](https://yufu-wang.github.io/phmr-page): promptable human mesh recovery (CVPR 2025)
 - [BEDLAM2.0](https://bedlam2.is.tuebingen.mpg.de/): synthetic video dataset of humans and moving cameras (NeurIPS 2025)
 - Split-and-Scale Latent 3D Representations (NeurIPS 2026)
+- [FLiTo](https://apple-aiml-research.github.io/ml-flito/): fast high-fidelity image-to-3D generation (ICLR 2027)
 
 Full publication and patent list: https://mkocabas.github.io/
