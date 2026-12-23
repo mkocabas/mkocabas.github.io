@@ -14,6 +14,7 @@
 - Apple, ML Research Intern (2023 – 2024): HUGS
 - NVIDIA Research, Research Scientist Intern (2022 – 2023): PACE
 - MPI-IS & ETH Zurich, PhD (2019 – 2024)
+- METU ImageLab, Research Assistant (2017 – 2019): EpipolarPose, MultiPoseNet
 
 ## Selected work
 - [VIBE](https://github.com/mkocabas/VIBE): video-based 3D human pose and shape estimation (CVPR 2020)
